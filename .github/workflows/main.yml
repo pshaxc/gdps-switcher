@@ -1,0 +1,26 @@
+name: Build Android Mod
+
+on:
+  push:
+    branches: ['**']
+  workflow_dispatch:
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        config:
+          - target: android64
+          - target: android32
+
+    name: Build ${{ matrix.config.target }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+      - uses: geode-sdk/build-geode-mod-docker@v1
+        with:
+          target: ${{ matrix.config.target }}
+          upload: true
+          
