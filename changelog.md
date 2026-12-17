@@ -1,3 +1,4 @@
+## 1.3.4 they wouldn't updated it so I did (gdplayer123672)
 ## 1.3.3 fixed me forgetting to add ios to one place.
 # 1.3.2
 ### No more Nintendo
